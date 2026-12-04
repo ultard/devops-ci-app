@@ -1,0 +1,12 @@
+---
+app_image: "ghcr.io/ultard/devops-ci-app"
+app_tag: "4aed25b50e62983fbab5488873c37348d86452b0"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
+
+automation_public_key_file: "{{ lookup('env', 'HOME') }}/.ssh/devops_vm.pub"
+
+ssh_login_users:
+  - ultar
+  - devops
